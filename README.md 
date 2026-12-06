@@ -1,0 +1,59 @@
+
+# 🎮 Gaming Website
+
+A multi-page gaming website developed using HTML, CSS, and JavaScript. This project showcases frontend web development skills through a gaming-themed user interface and game-related content.
+
+## 🌐 Live Demo
+
+[Visit Gaming Website](https://abhijith2k7.github.io/)
+
+## 🛠️ Technologies Used
+
+- HTML5 – Website structure
+- CSS3 – Styling and layout
+- JavaScript – Interactive functionality
+
+## ✨ Features
+
+- Gaming-themed user interface
+- Multiple HTML pages
+- Dedicated game-related content pages
+- Custom CSS styling
+- JavaScript functionality
+- Images and visual assets
+
+## 📂 Project Structure
+
+```text
+abhijith2k7.github.io/
+│
+├── index.html
+├── css/
+├── js/
+├── images/
+└── README.md
+```
+
+*Note: Update the folder structure above if your actual repository uses different folder names.*
+
+## 🚀 How to Run Locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/abhijith2k7/abhijith2k7.github.io.git
+   ```
+
+2. Open the downloaded project folder.
+3. Open `index.html` in your browser.
+
+## 👨‍💻 Developer
+
+**Pusthakala Abhijith Kasyap**
+
+- GitHub: [abhijith2k7](https://github.com/abhijith2k7)
+- LinkedIn: [Abhijith Kasyap](https://www.linkedin.com/in/abhijith-kasyap-408b0441a/)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
